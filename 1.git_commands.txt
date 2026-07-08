@@ -1,0 +1,34 @@
+# 1. Open the project folder in VS Code
+
+# 2. Open Terminal (Ctrl + `)
+
+# 3. Check Git installation
+git --version
+
+# 4. Configure Git (only once per computer)
+git config --global user.name "Your Name"
+git config --global user.email "your_email@example.com"
+
+# 5. Initialize Git repository
+git init
+
+# 6. Check repository status
+git status
+
+# 7. Add all files
+git add .
+
+# 8. Create first commit
+git commit -m "Initial commit"
+
+# 9. Rename default branch to main (recommended)
+git branch -M main
+
+# 10. Connect local project to GitHub repository
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+
+# 11. Verify remote URL
+git remote -v
+
+# 12. Push project to GitHub
+git push -u origin main
