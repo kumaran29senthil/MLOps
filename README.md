@@ -1,0 +1,1 @@
+#### End-to-end MLOps laboratory and capstone project implementing MLflow experiment tracking, DVC data versioning, FastAPI model serving, Docker deployment, CI/CD automation with GitHub Actions and Jenkins, automated testing, monitoring, and model rollback workflows
